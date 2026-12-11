@@ -288,7 +288,7 @@ def contact_block():
 h1, h2 = S["headline"]
 floats = "".join(
     f'<img class="float" src="/{E(b["cover"])}" alt="" style="width:{w}px;left:{x}%;top:{y}%;--r:{r}deg;animation-delay:{d}s">'
-    for b, w, x, y, r, d in zip(S["reading"][1:7], [74, 64, 70, 66, 72, 62], [3, 9, 4, 89, 93, 87], [14, 50, 76, 12, 46, 78], [-8, 6, -4, 7, -6, 5], [0, 1.5, 3, .8, 2.2, 3.6]))
+    for b, w, x, y, r, d in zip([x for x in S["reading"] if x["status"] != "read"][:6], [74, 64, 70, 66, 72, 62], [3, 9, 4, 89, 93, 87], [14, 50, 76, 12, 46, 78], [-8, 6, -4, 7, -6, 5], [0, 1.5, 3, .8, 2.2, 3.6]))
 chat = "".join(bubble(t, s, x) for t, s, x in S["bubbles"])
 hero = f"""<section class="hero">{floats}<div class="wrap">
 <div class="eyebrow">Founder, Zipply</div>
@@ -334,7 +334,7 @@ dark = f"""<section class="dark"><div class="wrap">
 books = f"""<section class="books-sec"><div class="wrap">
 <div class="reveal" style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap"><div><div class="eyebrow">Reading</div><h2 class="h-l" style="margin-top:14px">On my shelf.<br><span class="red">And on my list.</span></h2></div>
 <a class="btn btn-line" href="/reading/">All {len(S["reading"])} books</a></div>
-<div class="shelf mini">{"".join(book_html(b) for b in S["reading"][:6])}</div></div></section>"""
+<div class="shelf mini">{"".join(book_html(b) for b in [x for x in S["reading"] if x["status"] != "read"][:6])}</div></div></section>"""
 
 writing = f"""<section class="paper" style="padding:96px 0;border-top:1px solid var(--line)"><div class="narrow">
 <div class="eyebrow reveal">Writing</div><h2 class="h-l reveal" style="margin-top:14px">Notes.</h2>
@@ -353,9 +353,9 @@ to_read = [b for b in S["reading"] if b["status"] != "read"]
 reading = f"""<section class="hero"><div class="wrap" style="padding-bottom:56px"><div class="eyebrow">Reading</div><h1 class="h-xl">Books on<br><span class="red">my shelf.</span></h1>
 <p class="lead">What I have read, what is next, and who sent me to each one.</p></div></section>
 <section class="books-sec" style="padding-top:56px"><div class="wrap">
-<div class="eyebrow">Read</div><div class="shelf">{"".join(book_html(b) for b in read_list)}</div>
-<div class="eyebrow" style="margin-top:72px">Up next: {len(to_read)} favourites of people I admire</div>
+<div class="eyebrow">Up next: {len(to_read)} favourites of people I admire</div>
 <div class="shelf">{"".join(book_html(b) for b in to_read)}</div>
+<div class="eyebrow" style="margin-top:72px">Read</div><div class="shelf">{"".join(book_html(b) for b in read_list)}</div>
 <p class="small" style="margin-top:48px;max-width:640px">{E(S["readingSource"])} Covers from Open Library.</p></div></section>"""
 write("reading/index.html", page("Reading | Abhimanyu Dwivedi", reading, "/reading/", "Books on Abhimanyu Dwivedi's reading list."))
 
