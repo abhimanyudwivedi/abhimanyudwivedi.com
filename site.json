@@ -334,6 +334,13 @@
       "note": "Lesson: your job becomes making other people fast."
     },
     {
+      "year": "2024",
+      "org": "GitLab",
+      "title": "Worked on the numbers a public company reports.",
+      "body": "Senior analyst on the analytics and insights team in strategic finance. I built dashboards and data models that took manual work out of the monthly earnings process, and worked with FP&A, sales, product and customer success on the numbers behind their decisions.",
+      "note": "Lesson: when the numbers go public, every one of them has to hold."
+    },
+    {
       "year": "2026",
       "org": "Zipply",
       "title": "Started building on my own.",
@@ -362,5 +369,61 @@
       "href": "https://www.tryzipply.com/books/data-job-2027?utm_source=abhimanyudwivedi.com&utm_medium=referral&utm_campaign=personal-site",
       "body": "For data scientists, data engineers, ML engineers and analysts in the US. The same twelve chapters, written for data roles."
     }
-  ]
+  ],
+  "me": {
+    "title": [
+      "The whole story,",
+      "in numbers."
+    ],
+    "stats": [
+      {
+        "key": "declined",
+        "value": "$75K",
+        "label": "funding offered, and declined",
+        "note": "It came with two board seats for a solo founder. I chose to fund Zipply from customers instead."
+      },
+      {
+        "key": "raised",
+        "value": "$0",
+        "label": "raised from investors",
+        "note": "Every dollar Zipply spends comes from people who pay for it."
+      },
+      {
+        "key": "everPaid",
+        "value": "32",
+        "label": "people have paid for Zipply",
+        "note": "Since the first payment in June 2026."
+      },
+      {
+        "key": "signups",
+        "value": "277",
+        "label": "people signed up",
+        "note": "Since the first sign-up in April 2026."
+      },
+      {
+        "key": "team",
+        "value": "1",
+        "label": "person building it",
+        "note": "Me. Plus a lot of AI and two friends who help with leads and ideas."
+      },
+      {
+        "key": "years",
+        "value": "7",
+        "label": "years in data and operations",
+        "note": "Dell, a scooter startup, DigitalOcean, Vonage and GitLab."
+      },
+      {
+        "key": "books",
+        "value": "2",
+        "label": "free books written",
+        "note": "One for software jobs, one for data jobs."
+      },
+      {
+        "key": "teaching",
+        "value": "1",
+        "label": "university course taught",
+        "note": "Introduction to AI Agents, Polaris School of Technology."
+      }
+    ]
+  }
 }

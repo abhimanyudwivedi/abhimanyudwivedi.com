@@ -188,6 +188,21 @@ footer a:hover{color:#fff}
 .wbook p{margin-top:10px;font-size:14.5px;color:#525252;line-height:1.55}
 .wbook .go{margin-top:14px;font-size:14px;font-weight:600;color:var(--red)}
 @media(max-width:900px){.wbooks{grid-template-columns:1fr}.wbook{grid-template-columns:120px 1fr;gap:18px}}
+/* me in numbers */
+.me{padding:96px 0}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.mtile{border-radius:22px;padding:24px 22px;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.09);display:flex;flex-direction:column;gap:10px;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.mtile:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(10,10,10,.08),inset 0 0 0 1px rgba(204,29,42,.3)}
+.mtile b{font-size:clamp(36px,4vw,50px);font-weight:900;letter-spacing:-.04em;line-height:1}
+.mtile .l{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;line-height:1.5}
+.mtile .n{font-size:13.5px;color:#525252;line-height:1.5}
+.mtile.hero1{grid-column:span 2;background:var(--ink);color:#fff;box-shadow:none}
+.mtile.hero1 b{color:#ff5a5f;font-size:clamp(56px,7vw,88px)}
+.mtile.hero1 .n{color:rgba(255,255,255,.75);font-size:15px;max-width:420px}
+.mtile.hero2{grid-column:span 2;background:var(--red);color:#fff;box-shadow:none}
+.mtile.hero2 b{font-size:clamp(56px,7vw,88px)}
+.mtile.hero2 .n{color:rgba(255,255,255,.85);font-size:15px}
+@media(max-width:820px){.mgrid{grid-template-columns:1fr 1fr}.mtile.hero1,.mtile.hero2{grid-column:span 2}}
 """
 
 JS = r"""
@@ -295,6 +310,17 @@ def written_block(eyebrow="I wrote"):
             f'<div class="wbooks">{items}</div></div></section>')
 
 
+def me_block():
+    m = S["me"]
+    tiles = []
+    for i, st in enumerate(m["stats"]):
+        cls = " hero1" if i == 0 else (" hero2" if i == 1 else "")
+        tiles.append(f'<div class="mtile reveal{cls}"><b>{E(st["value"])}</b><span class="l">{E(st["label"])}</span><span class="n">{E(st["note"])}</span></div>')
+    return (f'<section class="me paper" style="border-top:1px solid var(--line)"><div class="wrap"><div class="reveal" style="max-width:720px"><div class="eyebrow">Overall</div>'
+            f'<h2 class="h-l" style="margin-top:14px">{E(m["title"][0])}<br><span class="red">{E(m["title"][1])}</span></h2></div>'
+            f'<div class="mgrid">{"".join(tiles)}</div><p class="small" style="margin-top:14px">Customer and sign-up counts read from Zipply\'s database on {E(S["now"]["asOf"])}, test accounts left out.</p></div></section>')
+
+
 def contact_block():
     c = S["contact"]
     mail = "".join(f'<a class="btn btn-red" href="mailto:{E(m)}">{E(m)}</a>' for m in c["emails"])
@@ -361,12 +387,12 @@ writing = f"""<section class="paper" style="padding:96px 0;border-top:1px solid 
 <div class="eyebrow reveal">Writing</div><h2 class="h-l reveal" style="margin-top:14px">Notes.</h2>
 <ul class="posts">{"".join(f'<li><a href="{p["path"]}"><h3>{E(p["title"])}</h3><span class="d">{nice(p["date"])}</span></a></li>' for p in posts[:4])}</ul></div></section>"""
 
-write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + journey + dark + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
+write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + me_block() + journey + dark + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
 
 # ---------------------------------------------------------------- inner pages
 now = f"""<section class="hero"><div class="wrap" style="padding-bottom:40px"><div class="eyebrow">Now</div><h1 class="h-xl">Where we're at.<br><span class="red">As it is.</span></h1>
 <p class="lead">Zipply's numbers, read from its database. Updated as things change.</p></div></section>
-<section class="numbers" style="padding-top:40px"><div class="wrap">{stats_block()}</div></section>{contact_block()}"""
+<section class="numbers" style="padding-top:40px"><div class="wrap">{stats_block()}</div></section>{me_block()}{contact_block()}"""
 write("now/index.html", page("Now | Abhimanyu Dwivedi", now, "/now/", "Zipply's numbers, as they are."))
 
 read_list = [b for b in S["reading"] if b["status"] == "read"]
