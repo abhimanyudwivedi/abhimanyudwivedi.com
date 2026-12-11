@@ -1,0 +1,57 @@
+{
+  "name": "Abhimanyu Dwivedi",
+  "short": "Abhi",
+  "url": "https://www.abhimanyudwivedi.com",
+  "tagline": "I build Zipply, in public.",
+  "intro": [
+    "I'm Abhi. I build Zipply, a job-search concierge: it finds the roles that fit you, tailors your CV, and I submit every application myself.",
+    "Before this I spent seven years in data and analytics at DigitalOcean, Vonage and Dell. I also teach a course on AI agents as a visiting professor at Polaris School of Technology in Bangalore.",
+    "This site is where I write down what I'm building, what's working, what isn't, and what I'm reading."
+  ],
+  "now": {
+    "asOf": "11 Dec 2026",
+    "stats": [
+      { "value": "10", "label": "paying customers right now" },
+      { "value": "$500", "label": "monthly revenue" },
+      { "value": "3,249", "label": "applications submitted for customers" },
+      { "value": "22,476", "label": "job matches scored" }
+    ],
+    "note": "Numbers are read from Zipply's database on the date above. $50 a month per customer, no investors, built from revenue."
+  },
+  "building": [
+    {
+      "title": "Zipply",
+      "href": "https://tryzipply.com",
+      "body": "A job-search concierge. Every night it reads company job boards, scores each role against your CV, tailors the CV for the good ones, and I review and submit each application. Customers get a daily email of what went out and why."
+    },
+    {
+      "title": "Teaching AI agents",
+      "href": "",
+      "body": "Visiting professor at Polaris School of Technology. An undergraduate course on AI agents: tool use, retrieval, structured output and the ways agents fail in production. Most of the examples come from building Zipply."
+    }
+  ],
+  "contact": {
+    "emails": ["abhimanyu@tryzipply.com", "jobforabhimanyu@gmail.com"],
+    "links": [
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/abhimanyu-dwivedi/" },
+      { "label": "X", "href": "https://x.com/Abhidwivedimany" },
+      { "label": "GitHub", "href": "https://github.com/abhimanyudwivedi" },
+      { "label": "Book 15 minutes", "href": "https://cal.com/abhimanyu-dwivedi-tljd45/15min" }
+    ]
+  },
+  "reading": [
+    { "title": "The Beginning of Infinity", "author": "David Deutsch", "status": "to read", "why": "Naval Ravikant's pick: \"it changed the way that I think\"." },
+    { "title": "The Remains of the Day", "author": "Kazuo Ishiguro", "status": "to read", "why": "Jeff Bezos's favourite novel." },
+    { "title": "Steal Like an Artist", "author": "Austin Kleon", "status": "read", "why": "How to take inspiration without copying. I turned it into a working method for Zipply's design." }
+  ],
+  "updates": [
+    {
+      "date": "11 Dec 2026",
+      "title": "A new home for this site",
+      "body": [
+        "Moved this site off Blogger. It will carry short updates on Zipply, the numbers as they are, and the books I'm reading.",
+        "This week: 10 paying customers. One asked for a refund inside our 7-day window and got the full amount back the same day. I'm also starting to test short animated stories that teach one job-search lesson each."
+      ]
+    }
+  ]
+}
