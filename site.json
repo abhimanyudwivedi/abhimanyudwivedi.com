@@ -11,10 +11,22 @@
   "now": {
     "asOf": "11 Dec 2026",
     "stats": [
-      { "value": "10", "label": "paying customers right now" },
-      { "value": "$500", "label": "monthly revenue" },
-      { "value": "3,249", "label": "applications submitted for customers" },
-      { "value": "22,476", "label": "job matches scored" }
+      {
+        "value": "10",
+        "label": "paying customers right now"
+      },
+      {
+        "value": "$500",
+        "label": "monthly revenue"
+      },
+      {
+        "value": "3,249",
+        "label": "applications submitted for customers"
+      },
+      {
+        "value": "22,476",
+        "label": "job matches scored"
+      }
     ],
     "note": "Numbers are read from Zipply's database on the date above. $50 a month per customer, no investors, built from revenue."
   },
@@ -31,18 +43,47 @@
     }
   ],
   "contact": {
-    "emails": ["abhimanyu@tryzipply.com", "jobforabhimanyu@gmail.com"],
+    "emails": [
+      "abhimanyu@tryzipply.com"
+    ],
     "links": [
-      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/abhimanyu-dwivedi/" },
-      { "label": "X", "href": "https://x.com/Abhidwivedimany" },
-      { "label": "GitHub", "href": "https://github.com/abhimanyudwivedi" },
-      { "label": "Book 15 minutes", "href": "https://cal.com/abhimanyu-dwivedi-tljd45/15min" }
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/abhimanyu-dwivedi/"
+      },
+      {
+        "label": "X",
+        "href": "https://x.com/Abhidwivedimany"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/abhimanyudwivedi"
+      },
+      {
+        "label": "Book 15 minutes",
+        "href": "https://cal.com/abhimanyu-dwivedi-tljd45/15min"
+      }
     ]
   },
   "reading": [
-    { "title": "The Beginning of Infinity", "author": "David Deutsch", "status": "to read", "why": "Naval Ravikant's pick: \"it changed the way that I think\"." },
-    { "title": "The Remains of the Day", "author": "Kazuo Ishiguro", "status": "to read", "why": "Jeff Bezos's favourite novel." },
-    { "title": "Steal Like an Artist", "author": "Austin Kleon", "status": "read", "why": "How to take inspiration without copying. I turned it into a working method for Zipply's design." }
+    {
+      "title": "The Beginning of Infinity",
+      "author": "David Deutsch",
+      "status": "to read",
+      "why": "Naval Ravikant's pick: \"it changed the way that I think\"."
+    },
+    {
+      "title": "The Remains of the Day",
+      "author": "Kazuo Ishiguro",
+      "status": "to read",
+      "why": "Jeff Bezos's favourite novel."
+    },
+    {
+      "title": "Steal Like an Artist",
+      "author": "Austin Kleon",
+      "status": "read",
+      "why": "How to take inspiration without copying. I turned it into a working method for Zipply's design."
+    }
   ],
   "updates": [
     {

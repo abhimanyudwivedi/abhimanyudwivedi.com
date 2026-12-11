@@ -75,7 +75,7 @@ def page(title, body, active="", desc=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
-<meta property="og:image" content="{S['url']}/img/abhi.jpg"><meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
@@ -158,7 +158,7 @@ building = "".join(
 writing_list = "".join(f'<li><a href="{p["path"]}"><h3>{E(p["title"])}</h3></a><div class="date">{nice(p["date"])}</div></li>' for p in posts[:3])
 
 home = f"""
-<div class="hero"><img src="/img/abhi.jpg" alt="Abhimanyu Dwivedi"><div><div class="eyebrow">Founder, Zipply</div><h1>{E(S['tagline'])}</h1></div></div>
+<div class="hero"><div><div class="eyebrow">Founder, Zipply</div><h1>{E(S['tagline'])}</h1></div></div>
 {''.join(f'<p class="lead">{E(x)}</p>' if i == 0 else f'<p>{E(x)}</p>' for i, x in enumerate(S['intro']))}
 <section><div class="eyebrow">Where we're at</div><h2>Zipply, in numbers</h2>{stats_html()}<p><a href="/now/">What changed this week</a></p></section>
 <section><div class="eyebrow">What I'm building</div><h2>Right now</h2>{building}</section>
