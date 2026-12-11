@@ -387,7 +387,7 @@ writing = f"""<section class="paper" style="padding:96px 0;border-top:1px solid 
 <div class="eyebrow reveal">Writing</div><h2 class="h-l reveal" style="margin-top:14px">Notes.</h2>
 <ul class="posts">{"".join(f'<li><a href="{p["path"]}"><h3>{E(p["title"])}</h3><span class="d">{nice(p["date"])}</span></a></li>' for p in posts[:4])}</ul></div></section>"""
 
-write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + me_block() + journey + dark + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
+write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + me_block() + journey + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
 
 # ---------------------------------------------------------------- inner pages
 now = f"""<section class="hero"><div class="wrap" style="padding-bottom:40px"><div class="eyebrow">Now</div><h1 class="h-xl">Where we're at.<br><span class="red">As it is.</span></h1>
