@@ -254,7 +254,7 @@
     [
       "line",
       "l",
-      "Zipply. 10 paying customers, the numbers are below. Ask me anything."
+      "Zipply. It finds the jobs that fit you and I apply for you. Ask me anything."
     ]
   ],
   "cards": [
@@ -345,7 +345,7 @@
       "org": "Zipply",
       "title": "Started building on my own.",
       "body": "Zipply finds the roles that fit a person, tailors their CV without inventing anything, and I submit every application myself. Built solo, funded by its customers.",
-      "note": "Where I am now. The numbers are above."
+      "note": "Where I am now."
     },
     {
       "year": "Aug 2026",
