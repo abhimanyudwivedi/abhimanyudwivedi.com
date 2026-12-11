@@ -67,32 +67,286 @@
   },
   "reading": [
     {
+      "title": "Steal Like an Artist",
+      "author": "Austin Kleon",
+      "status": "read",
+      "by": "",
+      "why": "How to take inspiration without copying. I turned it into a working method for Zipply's design.",
+      "cover": "img/books/steal-like-an-artist.jpg"
+    },
+    {
       "title": "The Beginning of Infinity",
       "author": "David Deutsch",
       "status": "to read",
-      "why": "Naval Ravikant's pick: \"it changed the way that I think\"."
+      "by": "Naval Ravikant",
+      "why": "It started re-forming my worldview.",
+      "cover": "img/books/the-beginning-of-infinity.jpg"
     },
     {
       "title": "The Remains of the Day",
       "author": "Kazuo Ishiguro",
       "status": "to read",
-      "why": "Jeff Bezos's favourite novel."
+      "by": "Jeff Bezos",
+      "why": "His favourite novel.",
+      "cover": "img/books/the-remains-of-the-day.jpg"
     },
     {
-      "title": "Steal Like an Artist",
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "status": "to read",
+      "by": "Elon Musk",
+      "why": "Often the question is harder than the answer.",
+      "cover": "img/books/the-hitchhiker-s-guide-to-the-galaxy.jpg"
+    },
+    {
+      "title": "Positioning: The Battle for Your Mind",
+      "author": "Al Ries & Jack Trout",
+      "status": "to read",
+      "by": "Jensen Huang",
+      "why": "A really fantastic book.",
+      "cover": "img/books/positioning-the-battle-for-your-mind.jpg"
+    },
+    {
+      "title": "Nonviolent Communication",
+      "author": "Marshall B. Rosenberg",
+      "status": "to read",
+      "by": "Satya Nadella",
+      "why": "One of the first books he asked everyone to read as CEO.",
+      "cover": "img/books/nonviolent-communication.jpg"
+    },
+    {
+      "title": "The Vital Question",
+      "author": "Nick Lane",
+      "status": "to read",
+      "by": "Andrej Karpathy",
+      "why": "The bridge from geology to biology.",
+      "cover": "img/books/the-vital-question.jpg"
+    },
+    {
+      "title": "The Making of the Atomic Bomb",
+      "author": "Richard Rhodes",
+      "status": "to read",
+      "by": "Dario Amodei",
+      "why": "Technology developed very quickly, with very broad implications.",
+      "cover": "img/books/the-making-of-the-atomic-bomb.jpg"
+    },
+    {
+      "title": "Surely You're Joking, Mr. Feynman!",
+      "author": "Richard P. Feynman",
+      "status": "to read",
+      "by": "Demis Hassabis",
+      "why": "How thrilling it is to explore the frontiers of science.",
+      "cover": "img/books/surely-you-re-joking-mr-feynman.jpg"
+    },
+    {
+      "title": "Walt Disney: The Triumph of the American Imagination",
+      "author": "Neal Gabler",
+      "status": "to read",
+      "by": "Brian Chesky",
+      "why": "Read it twice.",
+      "cover": "img/books/walt-disney-the-triumph-of-the-american-.jpg"
+    },
+    {
+      "title": "The Inner Game of Tennis",
+      "author": "W. Timothy Gallwey",
+      "status": "to read",
+      "by": "Patrick Collison",
+      "why": "One he very highly recommends.",
+      "cover": "img/books/the-inner-game-of-tennis.jpg"
+    },
+    {
+      "title": "The Old Man and the Sea",
+      "author": "Ernest Hemingway",
+      "status": "to read",
+      "by": "Jack Dorsey",
+      "why": "He keeps coming back to it.",
+      "cover": "img/books/the-old-man-and-the-sea.jpg"
+    },
+    {
+      "title": "Parkinson's Law",
+      "author": "C. Northcote Parkinson",
+      "status": "to read",
+      "by": "Tobi Lütke",
+      "why": "His favourite book on planet earth.",
+      "cover": "img/books/parkinson-s-law.jpg"
+    },
+    {
+      "title": "Show Your Work!",
       "author": "Austin Kleon",
-      "status": "read",
-      "why": "How to take inspiration without copying. I turned it into a working method for Zipply's design."
+      "status": "to read",
+      "by": "Ali Abdaal",
+      "why": "You don't need to be an expert to share what you've done.",
+      "cover": "img/books/show-your-work.jpg"
+    },
+    {
+      "title": "The Slight Edge",
+      "author": "Jeff Olson",
+      "status": "to read",
+      "by": "Steven Bartlett",
+      "why": "Learned more from it than from any degree.",
+      "cover": "img/books/the-slight-edge.jpg"
+    },
+    {
+      "title": "The Motive",
+      "author": "Patrick Lencioni",
+      "status": "to read",
+      "by": "Alex Hormozi",
+      "why": "Showed him why he was plateauing.",
+      "cover": "img/books/the-motive.jpg"
+    },
+    {
+      "title": "The Moral Animal",
+      "author": "Robert Wright",
+      "status": "to read",
+      "by": "Chris Williamson",
+      "why": "It changed his life.",
+      "cover": "img/books/the-moral-animal.jpg"
+    },
+    {
+      "title": "The War of Art",
+      "author": "Steven Pressfield",
+      "status": "to read",
+      "by": "Seth Godin",
+      "why": "One of the best books he has read.",
+      "cover": "img/books/the-war-of-art.jpg"
+    },
+    {
+      "title": "Obvious Adams",
+      "author": "Robert Updegraff",
+      "status": "to read",
+      "by": "Rory Sutherland",
+      "why": "If you read one business book this year.",
+      "cover": "img/books/obvious-adams.jpg"
+    },
+    {
+      "title": "Company of One",
+      "author": "Paul Jarvis",
+      "status": "to read",
+      "by": "Justin Welsh",
+      "why": "His favourite book on solopreneurship.",
+      "cover": "img/books/company-of-one.jpg"
+    },
+    {
+      "title": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "status": "to read",
+      "by": "Dan Koe",
+      "why": "He read it at a time it changed his life.",
+      "cover": "img/books/the-power-of-now.jpg"
     }
   ],
-  "updates": [
+  "updates": [],
+  "headline": [
+    "I build Zipply.",
+    "In public."
+  ],
+  "bubbles": [
+    [
+      "ink",
+      "r",
+      "what are you working on?"
+    ],
+    [
+      "soft",
+      "r",
+      "and how is it going, honestly?"
+    ],
+    [
+      "line",
+      "l",
+      "Zipply. 10 paying customers, the numbers are below. Ask me anything."
+    ]
+  ],
+  "cards": [
     {
-      "date": "11 Dec 2026",
-      "title": "A new home for this site",
-      "body": [
-        "Moved this site off Blogger. It will carry short updates on Zipply, the numbers as they are, and the books I'm reading.",
-        "This week: 10 paying customers. One asked for a refund inside our 7-day window and got the full amount back the same day. I'm also starting to test short animated stories that teach one job-search lesson each."
-      ]
+      "title": "Build",
+      "points": [
+        "Zipply, solo",
+        "a job-search concierge",
+        "from revenue, no investors"
+      ],
+      "tone": "red"
+    },
+    {
+      "title": "Teach",
+      "points": [
+        "AI agents",
+        "Polaris School of Technology",
+        "examples from Zipply"
+      ],
+      "tone": "ink"
+    },
+    {
+      "title": "Share",
+      "points": [
+        "real numbers",
+        "what worked",
+        "what didn't"
+      ],
+      "tone": "soft"
+    },
+    {
+      "title": "Read",
+      "points": [
+        "books on my list",
+        "and why each one",
+        "made it there"
+      ],
+      "tone": "line"
+    },
+    {
+      "title": "Write",
+      "points": [
+        "short notes",
+        "mostly to think",
+        "more clearly"
+      ],
+      "tone": "deep"
     }
-  ]
+  ],
+  "journey": [
+    {
+      "year": "2018",
+      "org": "Dell",
+      "title": "Started in supply chain.",
+      "body": "Senior business analyst on Dell's global order logistics. I built a Python monitoring tool that caught problem orders before customers did, and an automation engine that took most of the manual work off the support team.",
+      "note": "Lesson: the boring automation is usually the one that matters."
+    },
+    {
+      "year": "2021",
+      "org": "Vogo",
+      "title": "Ran operations at a scooter startup.",
+      "body": "Associate manager, operations. Budgets, insurance, root-cause analysis on a micro-mobility business. A small team and a real P&L.",
+      "note": "Lesson: a P&L teaches faster than a dashboard."
+    },
+    {
+      "year": "2021",
+      "org": "DigitalOcean",
+      "title": "Learned how revenue really works.",
+      "body": "Business analyst in revenue operations, working with the CEO, CRO and CPO on customer, revenue and product analytics. I built the sales team's compensation model.",
+      "note": "Lesson: every number has an owner who cares about it."
+    },
+    {
+      "year": "2023",
+      "org": "Vonage",
+      "title": "Led a team for the first time.",
+      "body": "Senior data analyst. I led four analysts and worked with sales, FP&A, product and HR on the data behind their decisions.",
+      "note": "Lesson: your job becomes making other people fast."
+    },
+    {
+      "year": "2026",
+      "org": "Zipply",
+      "title": "Started building on my own.",
+      "body": "Zipply finds the roles that fit a person, tailors their CV without inventing anything, and I submit every application myself. Built solo, funded by its customers.",
+      "note": "Where I am now. The numbers are above."
+    },
+    {
+      "year": "Aug 2026",
+      "org": "Polaris",
+      "title": "Started teaching.",
+      "body": "Visiting professor, Introduction to AI Agents, at Polaris School of Technology in Bangalore. Most of the course comes from things that broke while building Zipply.",
+      "note": "Teaching is the best test of whether I understand it."
+    }
+  ],
+  "readingSource": "The to-read list comes from a thread of 20 well-known people and their favourite books (@laki_0x on X, 11 Dec 2026). The picks are as the thread reported them."
 }
