@@ -316,7 +316,7 @@ def me_block():
     for i, st in enumerate(m["stats"]):
         cls = " hero1" if i == 0 else (" hero2" if i == 1 else "")
         tiles.append(f'<div class="mtile reveal{cls}"><b>{E(st["value"])}</b><span class="l">{E(st["label"])}</span><span class="n">{E(st["note"])}</span></div>')
-    return (f'<section class="me paper" style="border-top:1px solid var(--line)"><div class="wrap"><div class="reveal" style="max-width:720px"><div class="eyebrow">Overall</div>'
+    return (f'<section id="numbers" class="me paper" style="border-top:1px solid var(--line)"><div class="wrap"><div class="reveal" style="max-width:720px"><div class="eyebrow">Overall</div>'
             f'<h2 class="h-l" style="margin-top:14px">{E(m["title"][0])}<br><span class="red">{E(m["title"][1])}</span></h2></div>'
             f'<div class="mgrid">{"".join(tiles)}</div></div></section>')
 
@@ -387,13 +387,13 @@ writing = f"""<section class="paper" style="padding:96px 0;border-top:1px solid 
 <div class="eyebrow reveal">Writing</div><h2 class="h-l reveal" style="margin-top:14px">Notes.</h2>
 <ul class="posts">{"".join(f'<li><a href="{p["path"]}"><h3>{E(p["title"])}</h3><span class="d">{nice(p["date"])}</span></a></li>' for p in posts[:4])}</ul></div></section>"""
 
-write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + me_block() + journey + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
+write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + me_block() + journey + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
 
 # ---------------------------------------------------------------- inner pages
 now = f"""<section class="hero"><div class="wrap" style="padding-bottom:40px"><div class="eyebrow">Now</div><h1 class="h-xl">Where we're at.<br><span class="red">As it is.</span></h1>
-<p class="lead">Zipply's numbers, read from its database. Updated as things change.</p></div></section>
-<section class="numbers" style="padding-top:40px"><div class="wrap">{stats_block()}</div></section>{me_block()}{contact_block()}"""
-write("now/index.html", page("Now | Abhimanyu Dwivedi", now, "/now/", "Zipply's numbers, as they are."))
+<p class="lead">What I am working on, and the choices behind it.</p></div></section>
+{me_block()}{contact_block()}"""
+write("now/index.html", page("Now | Abhimanyu Dwivedi", now, "/now/", "What Abhimanyu Dwivedi is working on now."))
 
 read_list = [b for b in S["reading"] if b["status"] == "read"]
 to_read = [b for b in S["reading"] if b["status"] != "read"]
