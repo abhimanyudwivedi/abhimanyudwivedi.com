@@ -175,6 +175,19 @@ footer a:hover{color:#fff}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bubble{opacity:1;transform:none;animation:none}.float{animation:none}}
+/* books I wrote */
+.written{padding:96px 0;background:radial-gradient(900px 420px at 80% 0%,#fde3e3 0%,#fbf3ee 55%,#faf7f2 100%)}
+.wbooks{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.wbook{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;text-decoration:none;background:#fff;border-radius:26px;padding:24px;box-shadow:0 20px 50px rgba(10,10,10,.08),inset 0 0 0 1px rgba(0,0,0,.05);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.wbook:hover{transform:translateY(-4px);box-shadow:0 30px 60px rgba(10,10,10,.12),inset 0 0 0 1px rgba(204,29,42,.25)}
+.wbook .cover{position:relative;aspect-ratio:2/3;border-radius:4px 12px 12px 4px;box-shadow:0 18px 36px rgba(10,10,10,.22);transform:rotate(-3deg);transition:transform .3s}
+.wbook:hover .cover{transform:rotate(0deg) scale(1.03)}
+.wbook .cover img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.wbook .free{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--red);color:#fff;border-radius:99px;padding:4px 10px}
+.wbook h3{margin-top:12px;font-size:22px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.wbook p{margin-top:10px;font-size:14.5px;color:#525252;line-height:1.55}
+.wbook .go{margin-top:14px;font-size:14px;font-weight:600;color:var(--red)}
+@media(max-width:900px){.wbooks{grid-template-columns:1fr}.wbook{grid-template-columns:120px 1fr;gap:18px}}
 """
 
 JS = r"""
@@ -274,6 +287,14 @@ def book_html(b):
             f'<h3>{E(b["title"])}</h3><p class="by">{E(b["author"])}</p>{who}</div>')
 
 
+def written_block(eyebrow="I wrote"):
+    items = "".join(f'<a class="wbook reveal" href="{E(w["href"])}" target="_blank" rel="noopener"><div class="cover"><img loading="lazy" src="/{E(w["cover"])}" alt="Cover of {E(w["title"])}"></div><div><span class="free">Free ebook</span><h3>{E(w["title"])}</h3><p>{E(w["body"])}</p><p class="go">Get the free book &rarr;</p></div></a>' for w in S["written"])
+    return (f'<section class="written"><div class="wrap"><div class="reveal" style="max-width:720px"><div class="eyebrow">{E(eyebrow)}</div>'
+            f'<h2 class="h-l" style="margin-top:14px">Two books.<br><span class="red">Both free.</span></h2>'
+            f'<p class="lead" style="margin-top:16px">Everything I have learned applying for real job seekers, written down. One for software, one for data.</p></div>'
+            f'<div class="wbooks">{items}</div></div></section>')
+
+
 def contact_block():
     c = S["contact"]
     mail = "".join(f'<a class="btn btn-red" href="mailto:{E(m)}">{E(m)}</a>' for m in c["emails"])
@@ -340,7 +361,7 @@ writing = f"""<section class="paper" style="padding:96px 0;border-top:1px solid 
 <div class="eyebrow reveal">Writing</div><h2 class="h-l reveal" style="margin-top:14px">Notes.</h2>
 <ul class="posts">{"".join(f'<li><a href="{p["path"]}"><h3>{E(p["title"])}</h3><span class="d">{nice(p["date"])}</span></a></li>' for p in posts[:4])}</ul></div></section>"""
 
-write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + journey + dark + books + writing + contact_block(), "/", S["intro"][0]))
+write("index.html", page("Abhimanyu Dwivedi | Building Zipply in public", hero + roll + numbers + journey + dark + written_block() + books + writing + contact_block(), "/", S["intro"][0]))
 
 # ---------------------------------------------------------------- inner pages
 now = f"""<section class="hero"><div class="wrap" style="padding-bottom:40px"><div class="eyebrow">Now</div><h1 class="h-xl">Where we're at.<br><span class="red">As it is.</span></h1>
@@ -357,7 +378,7 @@ reading = f"""<section class="hero"><div class="wrap" style="padding-bottom:56px
 <div class="shelf">{"".join(book_html(b) for b in to_read)}</div>
 <div class="eyebrow" style="margin-top:72px">Read</div><div class="shelf">{"".join(book_html(b) for b in read_list)}</div>
 <p class="small" style="margin-top:48px;max-width:640px">{E(S["readingSource"])} Covers from Open Library.</p></div></section>"""
-write("reading/index.html", page("Reading | Abhimanyu Dwivedi", reading, "/reading/", "Books on Abhimanyu Dwivedi's reading list."))
+write("reading/index.html", page("Reading | Abhimanyu Dwivedi", reading + written_block("And the ones I wrote"), "/reading/", "Books on Abhimanyu Dwivedi's reading list."))
 
 wl = "".join(f'<li><a href="{p["path"]}"><h3>{E(p["title"])}</h3><span class="d">{nice(p["date"])}</span></a></li>' for p in posts)
 write("writing/index.html", page("Writing | Abhimanyu Dwivedi", f'<section class="hero"><div class="wrap" style="padding-bottom:48px"><div class="eyebrow">Writing</div><h1 class="h-xl">Notes.</h1><p class="lead">Things I have written down, mostly to think more clearly.</p></div></section><div class="narrow" style="padding:24px 20px 96px"><ul class="posts">{wl}</ul></div>', "/writing/", "Notes and essays by Abhimanyu Dwivedi."))

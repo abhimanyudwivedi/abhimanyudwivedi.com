@@ -348,5 +348,19 @@
       "note": "Teaching is the best test of whether I understand it."
     }
   ],
-  "readingSource": "The to-read list comes from a thread of 20 well-known people and their favourite books (@laki_0x on X, 11 Dec 2026). The picks are as the thread reported them."
+  "readingSource": "The to-read list comes from a thread of 20 well-known people and their favourite books (@laki_0x on X, 11 Dec 2026). The picks are as the thread reported them.",
+  "written": [
+    {
+      "title": "How to Get a Software Job in 2027",
+      "cover": "img/books/software-job-2027-cover.jpg",
+      "href": "https://www.tryzipply.com/books/software-job-2027?utm_source=abhimanyudwivedi.com&utm_medium=referral&utm_campaign=personal-site",
+      "body": "For software engineers in the US who can do the job and keep losing at the screen. Twelve chapters and 44 small things to do the same day."
+    },
+    {
+      "title": "How to Get a Data Job in 2027",
+      "cover": "img/books/data-job-2027-cover.jpg",
+      "href": "https://www.tryzipply.com/books/data-job-2027?utm_source=abhimanyudwivedi.com&utm_medium=referral&utm_campaign=personal-site",
+      "body": "For data scientists, data engineers, ML engineers and analysts in the US. The same twelve chapters, written for data roles."
+    }
+  ]
 }

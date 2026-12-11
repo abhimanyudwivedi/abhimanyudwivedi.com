@@ -164,6 +164,19 @@ footer a:hover{color:#fff}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bubble{opacity:1;transform:none;animation:none}.float{animation:none}}
+/* books I wrote */
+.written{padding:96px 0;background:radial-gradient(900px 420px at 80% 0%,#fde3e3 0%,#fbf3ee 55%,#faf7f2 100%)}
+.wbooks{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.wbook{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;text-decoration:none;background:#fff;border-radius:26px;padding:24px;box-shadow:0 20px 50px rgba(10,10,10,.08),inset 0 0 0 1px rgba(0,0,0,.05);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.wbook:hover{transform:translateY(-4px);box-shadow:0 30px 60px rgba(10,10,10,.12),inset 0 0 0 1px rgba(204,29,42,.25)}
+.wbook .cover{position:relative;aspect-ratio:2/3;border-radius:4px 12px 12px 4px;box-shadow:0 18px 36px rgba(10,10,10,.22);transform:rotate(-3deg);transition:transform .3s}
+.wbook:hover .cover{transform:rotate(0deg) scale(1.03)}
+.wbook .cover img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.wbook .free{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--red);color:#fff;border-radius:99px;padding:4px 10px}
+.wbook h3{margin-top:12px;font-size:22px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.wbook p{margin-top:10px;font-size:14.5px;color:#525252;line-height:1.55}
+.wbook .go{margin-top:14px;font-size:14px;font-weight:600;color:var(--red)}
+@media(max-width:900px){.wbooks{grid-template-columns:1fr}.wbook{grid-template-columns:120px 1fr;gap:18px}}
 </style></head><body>
 <header class="top"><div class="wrap"><a class="brand" href="/">Abhimanyu Dwivedi<span>.</span></a><nav><a href="/now/" class=" on">Now</a><a href="/reading/" class="">Reading</a><a href="/writing/" class="hide-sm">Writing</a><a class="btn btn-red" href="/#contact">Say hello</a></nav></div></header>
 <main><section class="hero"><div class="wrap" style="padding-bottom:40px"><div class="eyebrow">Now</div><h1 class="h-xl">Where we're at.<br><span class="red">As it is.</span></h1>
