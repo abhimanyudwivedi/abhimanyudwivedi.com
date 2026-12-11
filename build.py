@@ -318,7 +318,7 @@ def me_block():
         tiles.append(f'<div class="mtile reveal{cls}"><b>{E(st["value"])}</b><span class="l">{E(st["label"])}</span><span class="n">{E(st["note"])}</span></div>')
     return (f'<section class="me paper" style="border-top:1px solid var(--line)"><div class="wrap"><div class="reveal" style="max-width:720px"><div class="eyebrow">Overall</div>'
             f'<h2 class="h-l" style="margin-top:14px">{E(m["title"][0])}<br><span class="red">{E(m["title"][1])}</span></h2></div>'
-            f'<div class="mgrid">{"".join(tiles)}</div><p class="small" style="margin-top:14px">Customer and sign-up counts read from Zipply\'s database on {E(S["now"]["asOf"])}, test accounts left out.</p></div></section>')
+            f'<div class="mgrid">{"".join(tiles)}</div></div></section>')
 
 
 def contact_block():

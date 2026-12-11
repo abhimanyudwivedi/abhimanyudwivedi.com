@@ -387,42 +387,6 @@
         "value": "$0",
         "label": "raised from investors",
         "note": "Every dollar Zipply spends comes from people who pay for it."
-      },
-      {
-        "key": "everPaid",
-        "value": "32",
-        "label": "people have paid for Zipply",
-        "note": "Since the first payment in June 2026."
-      },
-      {
-        "key": "signups",
-        "value": "277",
-        "label": "people signed up",
-        "note": "Since the first sign-up in April 2026."
-      },
-      {
-        "key": "team",
-        "value": "1",
-        "label": "person building it",
-        "note": "Me. Plus a lot of AI and two friends who help with leads and ideas."
-      },
-      {
-        "key": "years",
-        "value": "7",
-        "label": "years in data and operations",
-        "note": "Dell, a scooter startup, DigitalOcean, Vonage and GitLab."
-      },
-      {
-        "key": "books",
-        "value": "2",
-        "label": "free books written",
-        "note": "One for software jobs, one for data jobs."
-      },
-      {
-        "key": "teaching",
-        "value": "1",
-        "label": "university course taught",
-        "note": "Introduction to AI Agents, Polaris School of Technology."
       }
     ]
   }
